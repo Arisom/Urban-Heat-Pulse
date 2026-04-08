@@ -1,0 +1,5 @@
+{
+  "name": "Urban Heat Pulse: Geospatial UHI Dashboard",
+  "description": "A comprehensive geospatial dashboard for monitoring, predicting, and simulating Urban Heat Island (UHI) effects using Google Earth Engine and Landsat imagery.",
+  "requestFramePermissions": ["geolocation"]
+}
